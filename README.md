@@ -34,11 +34,7 @@ The datasets (`Fuel_Level_Part_1.csv`, `Fuel_Level_Part_2.csv`, `Tanks.csv`, `Lo
 
 ## Looking back: what we would improve
 
-- **Use real consumption.** The 1.86 million fuel-level readings could give actual consumption instead of purchases, and let the 7-day reorder threshold be tested against actual stockouts.
-- **Add holding cost and shelf life.** The project brief said to ignore them, but at slow-selling stations ordering up to full capacity means holding fuel for a long time.
-- **Realistic delivery sizes.** The savings assume orders reach the top discount tier. A distribution of delivery sizes would give a realistic range.
 - **Discount the tank benefit.** Include inflation and a discount rate in the 5-year view, and test other tank sizes and fuel types.
-- **Better purchase-timing test.** Check the weekday effect separately by station and fuel type, since it looks strongest for gasoline, and account for which days deliveries are actually possible.
 - **Reproducible station classification.** Replace judging stations by eye with a rule, such as the number of days below the reorder threshold.
 
 ## Tools
