@@ -19,7 +19,7 @@ The inventory policy uses the Economic Order Quantity (EOQ) and a Reorder Point 
 
 ## Data
 
-The datasets (`Fuel_Level_Part_1.csv`, `Fuel_Level_Part_2.csv`, `Tanks.csv`, `Locations.csv`, `Invoices.csv`) came with the course project and are not included in this repository because of their size. To run the notebook, place the files in the same folder as the notebook.
+The datasets (`Fuel_Level_Part_1.csv`, `Fuel_Level_Part_2.csv`, `Tanks.csv`, `Locations.csv`, `Invoices.csv`) were provided for the course project and contain obfuscated industry data, so they are not redistributed in this repository. To run the notebooks, place the files in the same folder as the notebook. `Corrections_and_Results.ipynb` only needs `Invoices.csv` and `Tanks.csv`.
 
 ## Tools
 
